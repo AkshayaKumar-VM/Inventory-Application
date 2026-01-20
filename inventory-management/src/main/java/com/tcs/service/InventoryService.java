@@ -1,0 +1,21 @@
+package com.tcs.service;
+
+import com.tcs.model.InventoryItem;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface InventoryService {
+    
+    List<InventoryItem> getAllItems();
+    
+    Optional<InventoryItem> getItemById(Long id);
+    
+    InventoryItem createItem(InventoryItem item);
+    
+    InventoryItem updateItem(Long id, InventoryItem item);
+    
+    void deleteItem(Long id);
+    
+    List<InventoryItem> searchItems(String keyword);
+}

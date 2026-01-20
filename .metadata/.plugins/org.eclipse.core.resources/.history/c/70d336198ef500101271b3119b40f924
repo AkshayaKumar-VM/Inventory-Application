@@ -1,0 +1,18 @@
+package com.tcs.repository;
+
+import com.tcs.model.InventoryItem;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import java.util.List;
+import java.util.Optional;
+
+public interface InventoryRepository extends JpaRepository<InventoryItem, Long> {
+    
+    Optional findBySku(String sku);
+    
+    List findByNameContainingIgnoreCase(String name);
+    
+    List findByCategory(String category);
+    
+    boolean existsBySku(String sku);
+}	

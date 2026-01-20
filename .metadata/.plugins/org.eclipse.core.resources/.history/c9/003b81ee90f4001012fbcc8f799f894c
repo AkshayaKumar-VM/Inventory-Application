@@ -1,0 +1,46 @@
+package com.tcs.service;
+
+import java.util.List;
+import java.util.Optional;
+
+import com.tcs.model.InventoryItem;
+
+public class InventoryServiceImpl implements InventoryService {
+
+	@Override
+	public List getAllItems() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Optional getItemById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public InventoryItem createItem(InventoryItem item) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public InventoryItem updateItem(Long id, InventoryItem item) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteItem(Long id) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public List searchItems(String keyword) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}
